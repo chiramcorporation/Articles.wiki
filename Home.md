@@ -7,4 +7,8 @@ Run the below commands at the Project Root folder
 ==> git commit -m [YOUR COMMIT MESSAGE]  
 ==> git branch -M main  
 ==> git remote add origin [YOUR GIT REPO URL(.git)]  
-==> git push -u origin main  
+==> git push -u origin main
+
+Run the Below Command to push entire repository and all Branches
+
+==> git push REMOTE_URL --mirror
